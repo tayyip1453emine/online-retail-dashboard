@@ -1,0 +1,6 @@
+jupyter
+pandas
+openpyxl
+matplotlib
+numpy
+ipython
